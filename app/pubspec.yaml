@@ -1,0 +1,39 @@
+name: freely
+description: Freely application.
+publish_to: 'none'
+version: 0.1.0-preview.1+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  dartssh2: 4.1.0
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^3.4.3
+  flutter_secure_storage: ^11.2.0
+  intl: ^0.20.3
+  path_provider: ^2.1.6
+  sqlite3: ^3.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  very_good_analysis: ^11.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/InterVariable.ttf
+
+hooks:
+  user_defines:
+    sqlite3:
+      source: sqlcipher
